@@ -1,11 +1,12 @@
-### [Home](https://github.com/WSU-4110/PetPal/wiki/)
+### [Home Page]
+* [Home](https://github.com/WSU-4110/PetPal/wiki/)
 
-### Sprints
+### Sprint Pages
 * 
 * 
 * 
 
-### Scrums
+### Scrum Pages
 * 
 * 
 * 
