@@ -13,4 +13,4 @@ Tech Stacks Utilized:
 * Flutter
 * Dart
 * Android Studio
-* MySQL
+* SQLITE
