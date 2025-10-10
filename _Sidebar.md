@@ -8,7 +8,7 @@
 
 ### Scrum Pages
 * [Scrum Meeting 1](https://github.com/WSU-4110/PetPal/wiki/Scrum-1-(9‐16‐25))
-* 
+* [Scrum Meeting 2](https://github.com/WSU-4110/PetPal/wiki/Scrum-2-(9‐23‐25))
 * 
 *
 * 
