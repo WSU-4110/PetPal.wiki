@@ -6,6 +6,6 @@ Ethan Stoneman - Frontend login/registration screen random picture, as well as f
 
 Aidan Demps - Backend development
 
-Sumaiya Riya - Frontend development - Added the colors and 
+Sumaiya Riya - Frontend development
 
 Maryam Kassem - Frontend development
