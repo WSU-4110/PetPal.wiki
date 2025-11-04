@@ -13,5 +13,5 @@
 * [Scrum Meeting 4](https://github.com/WSU-4110/PetPal/wiki/Scrum-4-(10-14-25))
 * [Scrum Meeting 5](https://github.com/WSU-4110/PetPal/wiki/Scrum-5-(10-20-25))
 * [Scrum Meeting 6](https://github.com/WSU-4110/PetPal/wiki/Scrum-6-(10-28-25))
-* 
+* [Scrum Meeting 7](https://github.com/WSU-4110/PetPal/wiki/Scrum-7-(11-4-25))
 * 
