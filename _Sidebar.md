@@ -4,7 +4,12 @@
 ### Sprint Pages
 * [Sprint 1](https://github.com/WSU-4110/PetPal/wiki/Sprint-1)
 * [Sprint 2](https://github.com/WSU-4110/PetPal/wiki/Sprint-2)
-* 
+* [Sprint 3](https://github.com/WSU-4110/PetPal/wiki/Sprint-3)
+
+### Sprint Backlog
+* [Sprint 1 Backlog](https://github.com/WSU-4110/PetPal/wiki/Sprint-1-Backlog)
+* [Sprint 2 Backlog](https://github.com/WSU-4110/PetPal/wiki/Sprint-2-Backlog)
+* [Sprint 3 Backlog](https://github.com/WSU-4110/PetPal/wiki/Sprint-3-Backlog)
 
 ### Scrum Pages
 * [Scrum Meeting 1](https://github.com/WSU-4110/PetPal/wiki/Scrum-1-(9‐16‐25))
