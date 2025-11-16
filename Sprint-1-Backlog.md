@@ -1,6 +1,6 @@
 Completed features:
-* FR-1
-* FR-2
+* FR-1 [Pet Profile Creation](https://github.com/WSU-4110/PetPal/issues/1)
+* FR-2 
 * FR-8
 * FR-12
 
