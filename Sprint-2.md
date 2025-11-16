@@ -1,11 +1,9 @@
 Worked on many features to completion or are currently still being done
 
-Zara Obioha - Backend development
+Zara Obioha - Changing the UI to make it more appealing, started adding pet pictures for pet creation implementation, and added settings and search.
 
-Ethan Stoneman - Frontend login/registration screen random picture, as well as fixed a bug with pets not loading until creating a new one
+Ethan Stoneman - Frontend login/registration screen random picture, minor bug fixes, began to add vet accounts and separate dashboards.
 
-Aidan Demps - Backend development
+Aidan Demps - Working on implementing notifications.
 
-Sumaiya Riya - Frontend development
-
-Maryam Kassem - Frontend development
+Sumaiya Riya - UI changes to make it more consistent throughout the app.
