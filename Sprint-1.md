@@ -8,4 +8,4 @@ Ethan Stoneman - Added a few database components for the pet form page, got the 
 
 Aidan Demps - Added calendar page and syncing reminders.
 
-Sumaiya Riya - Ui overhaul for login screen.
+Sumaiya Riya - UI overhaul for login screen.
