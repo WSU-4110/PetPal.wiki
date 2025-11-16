@@ -11,6 +11,3 @@ Features to be worked on for next sprint:
 * FR-9: Search and Filter
 * FR-10: Task Completion Tracking
 * FR-11: Preloaded Care Instructions
-
-
-50 minutes
