@@ -1,16 +1,16 @@
 Completed features:
-* FR-1 [Pet Profile Creation](https://github.com/WSU-4110/PetPal/issues/1)
-* FR-2 
-* FR-8
-* FR-12
+* FR-1: Pet Profile Creation
+* FR-2:  Feeding Reminders
+* FR-8: Calendar Integration 
+* FR-12: Veterinary Records
 
 Features to be worked on for next sprint:
-* FR-3
-* FR-4
-* FR-5
-* FR-9
-* FR-10
-* FR-11
+* FR-3: Exercise/Walk Logging
+* FR-4: Medication Tracking
+* FR-5: Push Notifications
+* FR-9: Search and Filter
+* FR-10: Task Completion Tracking
+* FR-11: Preloaded Care Instructions
 
 
 50 minutes
