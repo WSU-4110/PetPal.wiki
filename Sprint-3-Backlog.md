@@ -1,12 +1,11 @@
 Completed features:
 * FR-3: Exercise/Walk Logging
-* FR-5: Push Notifications
 * FR-6: Grooming/Training Logs
 * FR-7: Weekly/Monthly Reports
 * FR-10: Task Completion Tracking
-* FR-13: Different Stakeholder logins
 * FR-14: Vet Appointment Reminders
 * FR-15: Grooming/Training Appointments
+* FR-21: Different Stakeholder logins
 * NFR-1: Security
 * NFR-2: Usability
 * NFR-3: Reliability
@@ -15,3 +14,7 @@ Completed features:
 
 Future fixes:
 * Bug fixes and more code cleanup
+* FR-5: Push Notifications
+
+Not Planned:
+* FR-13: Share/Export Medical Records
