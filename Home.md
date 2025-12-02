@@ -14,6 +14,7 @@ Tech Stacks Utilized:
 * Dart
 * Android Studio
 * SQLITE
+* Xcode
 
 Tools Used:
 
