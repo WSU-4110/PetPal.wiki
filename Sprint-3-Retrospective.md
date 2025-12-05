@@ -1,0 +1,1 @@
+Most of the features and work done between Sprint 2 and 3. Most members did their fair share and allowed the project presentation to go smoothly. A few minor additions should be added but the app runs and functions well.
