@@ -1,0 +1,1 @@
+Learning how flutter works and struggled getting an emulator working. Just some basic startup was achieved and a few pages designed.
