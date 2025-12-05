@@ -14,7 +14,7 @@ Completed features:
 
 Future fixes:
 * Bug fixes and more code cleanup
-* FR-5: Push Notifications
 
 Not Planned:
 * FR-13: Share/Export Medical Records
+* FR-5: Push Notifications (Notifications added but not push notifications)
