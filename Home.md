@@ -22,6 +22,3 @@ Tools Used:
 * Github Copilot - Automated some commit messages
 * ChatGPT – Assisted with bug fixes and generating breed prompts for images
 * Magic Studio - Generated AI pet images through prompts
-
- 
-* 
